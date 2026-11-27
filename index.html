@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es-PE" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ernesto Investing AI · Sistema Web Integrado (i18n)</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="toolbar" role="toolbar" aria-label="Controles de internacionalización">
+    <label>
+      <span id="lbl_lang">Idioma</span>
+      <select id="sel_locale" aria-label="Selector de idioma por endónimo"></select>
+    </label>
+    <label>
+      <span id="lbl_tz">Zona horaria</span>
+      <select id="sel_tz" aria-label="Selector de zona horaria">
+        <option value="America/Lima">America/Lima (UTC-5)</option>
+        <option value="America/New_York">America/New_York (ET)</option>
+        <option value="Asia/Tokyo">Asia/Tokyo (JST)</option>
+        <option value="Asia/Riyadh">Asia/Riyadh (AST)</option>
+        <option value="Europe/Madrid">Europe/Madrid (CET)</option>
+      </select>
+    </label>
+    <button id="btn_ver_a" type="button" aria-pressed="false">Versión A (antes)</button>
+    <button id="btn_ver_b" type="button" aria-pressed="true">Versión B (i18n)</button>
+    <label class="pseudo-check">
+      <input type="checkbox" id="chk_pseudo">
+      <span>Pseudolocalizar (+40 %)</span>
+    </label>
+    <button id="btn_audit" type="button">Auditar DOM</button>
+    <button id="btn_csv" type="button">Exportar CSV DOM</button>
+  </header>
+
+  <main id="app"></main>
+
+  <main>
+    <section class="card">
+      <h2 style="margin-block-start:0">Auditoría del DOM (Antes vs. Después de i18n)</h2>
+      <div class="table-wrap">
+        <table id="audit_table">
+          <thead>
+            <tr>
+              <th>Hora</th>
+              <th>Módulo</th>
+              <th>Locale</th>
+              <th>Versión</th>
+              <th>Pseudo</th>
+              <th>Truncados</th>
+              <th>Desbordes</th>
+              <th>lang ok</th>
+              <th>dir ok</th>
+              <th>Caracteres</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="mut">Mide <code>scrollWidth &gt; clientWidth</code> (truncados) y desbordes horizontales en tiempo real para el informe del equipo.</p>
+    </section>
+  </main>
+
+  <script src="investing_i18n_kit/i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,233 @@
+:root {
+  --bg: #f4f7fb;
+  --card: #ffffff;
+  --ink: #0d1b2a;
+  --mut: #526275;
+  --brand: #0b2a4a;
+  --acc: #0f766e;
+  --up: #0a7d36;
+  --dn: #b42318;
+  --bd: #d5deea;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font: 15px/1.5 system-ui, "Segoe UI", Arial, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* Barra superior de herramientas i18n */
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: var(--brand);
+  color: #fff;
+  padding-block: 0.55rem;
+  padding-inline: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.toolbar label {
+  font-size: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.toolbar select, .toolbar button {
+  font: inherit;
+  padding: 0.32rem 0.55rem;
+  border-radius: 6px;
+  border: 1px solid #9fb3c8;
+}
+
+.toolbar button {
+  background: #fff;
+  color: var(--brand);
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.toolbar button[aria-pressed="true"] {
+  background: #facc15;
+  border-color: #eab308;
+}
+
+.pseudo-check {
+  flex-direction: row !important;
+  align-items: center;
+  gap: 0.4rem !important;
+  font-size: 13px !important;
+  cursor: pointer;
+}
+
+main {
+  max-width: 1180px;
+  margin-inline: auto;
+  padding: 1rem;
+}
+
+/* Navegación común entre los 8 módulos */
+.navbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  background: var(--card);
+  padding: 0.7rem 1rem;
+  border-radius: 12px;
+  border: 1px solid var(--bd);
+  margin-block-end: 1rem;
+}
+
+.brand {
+  font-weight: 800;
+  color: var(--brand);
+  font-size: 1.05rem;
+  margin-inline-end: 0.75rem;
+}
+
+.nav-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.nav-btn {
+  background: transparent;
+  color: var(--ink);
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 0.4rem 0.75rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  min-width: 4.5rem;
+}
+
+.nav-btn:hover { background: #eef3f9; }
+.nav-btn.active {
+  background: var(--brand);
+  color: #fff;
+}
+
+.locale-badge {
+  margin-inline-start: auto;
+  font-size: 13px;
+  color: var(--mut);
+  background: #eef3f9;
+  padding: 0.25rem 0.6rem;
+  border-radius: 99px;
+}
+
+/* Tarjetas KPI y contenido */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.85rem;
+  margin-block-end: 1rem;
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--bd);
+  border-radius: 12px;
+  padding: 1rem;
+  margin-block-end: 1rem;
+}
+
+.kpi b {
+  display: block;
+  font-size: 22px;
+  margin-block-start: 0.25rem;
+}
+
+.mut { color: var(--mut); font-size: 13px; }
+.up { color: var(--up); font-weight: 600; }
+.dn { color: var(--dn); font-weight: 600; }
+
+.pill {
+  display: inline-block;
+  padding: 0.15rem 0.55rem;
+  border-radius: 99px;
+  background: #e0f2f1;
+  color: #0f766e;
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.table-wrap { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+}
+
+th, td {
+  padding: 0.55rem 0.65rem;
+  border-block-end: 1px solid var(--bd);
+  text-align: start;
+}
+
+th { background: #f8fafc; font-weight: 700; }
+
+input[type="text"], input[type="number"], select.field {
+  font: inherit;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--bd);
+  border-radius: 8px;
+}
+
+button.primary {
+  background: var(--acc);
+  color: #fff;
+  border: 0;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  min-width: 6rem;
+}
+
+.bar-bg {
+  background: #e2e8f0;
+  border-radius: 99px;
+  height: 10px;
+  width: 100%;
+  min-width: 80px;
+  overflow: hidden;
+}
+
+.bar-fill {
+  background: var(--acc);
+  height: 100%;
+}
+
+/* Simulación de Versión A (antes de i18n) para medir truncados/desbordes */
+.mode-A { direction: ltr !important; text-align: left !important; }
+.mode-A th, .mode-A td { text-align: left !important; }
+.mode-A .fixed-a {
+  width: 92px;
+  display: inline-block;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  vertical-align: bottom;
+}
+.mode-A .nav-btn {
+  width: 84px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ok { color: var(--up); font-weight: 700; }
+.bad { color: var(--dn); font-weight: 700; }
+.aviso { font-size: 12px; color: var(--mut); margin-block-start: 1rem; }

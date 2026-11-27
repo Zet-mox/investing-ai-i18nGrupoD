@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "portfolio_value": 125430.50,
+    "daily_change": 0.0123,
+    "currency": "USD",
+    "active_alerts": 3,
+    "last_update_utc": "2026-11-20T21:00:00Z",
+    "nyse_close_utc": "2026-11-20T21:00:00Z"
+  },
+  "assets": [
+    { "ticker": "BVN", "name": "Buenaventura", "price": 18.42, "change": 0.0123, "signal": "buy", "prob_up": 0.74, "pred_30d": 19.85, "ci_low": 18.10, "ci_high": 21.60, "volatility": 0.28 },
+    { "ticker": "ALM", "name": "Álamos Gold", "price": 14.10, "change": -0.0214, "signal": "sell", "prob_up": 0.31, "pred_30d": 13.20, "ci_low": 12.05, "ci_high": 14.35, "volatility": 0.32 },
+    { "ticker": "SCC", "name": "Southern Copper", "price": 112.35, "change": 0.0061, "signal": "hold", "prob_up": 0.54, "pred_30d": 114.10, "ci_low": 107.50, "ci_high": 120.70, "volatility": 0.24 },
+    { "ticker": "NAN", "name": "Ñandú Minerals (demo)", "price": 3.76, "change": 0.0334, "signal": "buy", "prob_up": 0.81, "pred_30d": 4.25, "ci_low": 3.80, "ci_high": 4.70, "volatility": 0.41 },
+    { "ticker": "ABA", "name": "Ábaco Capital (demo)", "price": 27.90, "change": -0.0049, "signal": "hold", "prob_up": 0.48, "pred_30d": 27.65, "ci_low": 25.90, "ci_high": 29.40, "volatility": 0.19 },
+    { "ticker": "ZNC", "name": "Zinc Perú (demo)", "price": 9.05, "change": 0.0000, "signal": "hold", "prob_up": 0.51, "pred_30d": 9.18, "ci_low": 8.45, "ci_high": 9.91, "volatility": 0.26 }
+  ],
+  "regression_series": {
+    "BVN": [18.42, 18.55, 18.61, 18.80, 19.05, 19.32, 19.60, 19.85],
+    "SCC": [112.35, 112.60, 112.90, 113.15, 113.40, 113.75, 113.90, 114.10],
+    "NAN": [3.76, 3.82, 3.90, 3.96, 4.04, 4.12, 4.19, 4.25]
+  },
+  "optimizer": [
+    { "id": "OPT-M1", "method": "Markowitz (Min Var)", "expected_return": 0.114, "risk_std": 0.142, "sharpe": 0.80, "weights": "ABA 40% · SCC 35% · BVN 25%" },
+    { "id": "OPT-N2", "method": "NSGA-II (Balanceado)", "expected_return": 0.168, "risk_std": 0.195, "sharpe": 0.86, "weights": "BVN 40% · SCC 30% · NAN 20% · ABA 10%" },
+    { "id": "OPT-N3", "method": "NSGA-III (Max Retorno)", "expected_return": 0.235, "risk_std": 0.289, "sharpe": 0.81, "weights": "NAN 45% · BVN 35% · ZNC 20%" }
+  ],
+  "portfolios": [
+    { "level": "conservative", "capital": 45000.00, "expected_return": 0.085, "max_drawdown": -0.062, "assets_count": 4, "allocation": "ABA 45% · SCC 30% · BVN 15% · ZNC 10%" },
+    { "level": "moderate", "capital": 50430.50, "expected_return": 0.152, "max_drawdown": -0.128, "assets_count": 5, "allocation": "BVN 35% · SCC 30% · ABA 20% · NAN 10% · ZNC 5%" },
+    { "level": "aggressive", "capital": 30000.00, "expected_return": 0.241, "max_drawdown": -0.215, "assets_count": 3, "allocation": "NAN 50% · BVN 35% · ALM 15%" }
+  ],
+  "backtesting": [
+    { "strategy": "ML Clasificación + Regresión", "period": "2025–2026 (252 sesiones)", "initial_cap": 100000.00, "final_cap": 125430.50, "total_return": 0.2543, "win_rate": 0.64, "trades": 48 },
+    { "strategy": "Optimizador NSGA-II", "period": "2025–2026 (252 sesiones)", "initial_cap": 100000.00, "final_cap": 119840.00, "total_return": 0.1984, "win_rate": 0.61, "trades": 24 },
+    { "strategy": "Buy & Hold Benchmark", "period": "2025–2026 (252 sesiones)", "initial_cap": 100000.00, "final_cap": 111200.00, "total_return": 0.1120, "win_rate": 0.53, "trades": 6 }
+  ]
+}

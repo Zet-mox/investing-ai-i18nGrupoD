@@ -1,0 +1,34 @@
+{
+  "_estado": "BORRADOR: requiere revisión de hablante nativo; las claves ausentes usan es-PE",
+  "brand": "Ernesto Investing AI",
+  "nav_dash": "Qhawana",
+  "nav_watch": "Qhawapayay",
+  "nav_trade": "Rantiy-Qatuy",
+  "nav_class": "T'aqay",
+  "nav_reg": "Ñawpaqman yupay",
+  "nav_opt": "Allinchay",
+  "nav_port": "Qullqi tantasqakuna",
+  "nav_back": "Ñawpaq pachapi tupuy",
+  "portfolio": "Qullqi tantasqa chanin",
+  "change_today": "Kunan p'unchaw tikray",
+  "buy": "Rantiy",
+  "sell": "Qatuy",
+  "hold": "Hapiy",
+  "ticker": "Unancha",
+  "name": "Suti",
+  "price": "Chanin",
+  "change": "Tikray",
+  "signal": "Willay",
+  "qty": "Hayk'a",
+  "alerts": {
+    "other": "{n} willay"
+  },
+  "shares": {
+    "other": "{n} t'aqa"
+  },
+  "risk": "Sasachakuy",
+  "conservative": "Allillamanta",
+  "moderate": "Chawpi",
+  "aggressive": "Kallpasapa",
+  "disclaimer": "Yachaywasipaq rikuchiy. Manam qullqi churanapaq kamachiychu."
+}
